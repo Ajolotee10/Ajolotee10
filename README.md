@@ -108,7 +108,7 @@ ___
 
 [Steam]()
 
-[Medal]()
+[Medal](https://medal.tv/u/Ajolotee02)
 
 Discord: (4j0lote3)
 
