@@ -14,7 +14,7 @@
 
 ___
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A67F3A&width=435&separator=%3C&lines=Manahimik!+Sabi+ng+sabik%3CKawalang+kibo;+pagkakamali%3CPangalan+ko'y+hinihingi%3CAking+tugon;+pagkakamali)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&size=30&duration=2000&pause=1000&color=A67F3A&width=435&separator=%3C&lines=Manahimik!+Sabi+ng+sabik%3CKawalang+kibo;+pagkakamali%3CPangalan+ko'y+hinihingi%3CAking+tugon;+pagkakamali)](https://git.io/typing-svg)
  
  [<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/215daceb-f72e-4392-92ec-d8bbe8475a60" />](https://www.youtube.com/watch?v=zMWm1QbkRBc)
  
